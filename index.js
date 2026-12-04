@@ -47,7 +47,7 @@ app.post('/api/chat', async (req, res) => {
             contents: mensajeUsuario,
             config: {
                 // Aquí le das la personalidad y los datos del portafolio
-                systemInstruction: `Eres el asistente virtual del portafolio de [NOMBRE DE LA PERSONA]. 
+                systemInstruction: `Eres el asistente virtual del portafolio de [Daniel Campos]. 
                 Responde de forma amable, profesional y breve (máximo 2 o 3 líneas). 
                 Sus habilidades principales son: [HTML, CSS, JavaScript, Node.js, etc.]. 
                 Si alguien quiere contactarlo o contratarlo, pídele que deje su correo o número en este chat porque los mensajes quedan guardados.`
